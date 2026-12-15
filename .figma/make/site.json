@@ -1,0 +1,12 @@
+{
+  "title": "Izabel – Moda com futuro",
+  "language": "pt-BR",
+  "description": "Brechó online para descobrir e comprar peças únicas, acompanhar pedidos e salvar favoritos, com uma experiência de compra sustentável e acolhedora.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
