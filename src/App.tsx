@@ -1,3 +1,4 @@
+import heroImage from "./assets/hero-izabel.png";
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import Admin from "./Admin";
 import { useAuth } from "./auth";
@@ -389,7 +390,7 @@ function Home({ go }: { go: (p: Page) => void }) {
           <div className="hero-placeholder">
             <img
               className="hero-illustration"
-              src="/src/assets/hero-izabel.png"
+              src={heroImage}
               alt="Ilustração de uma mulher segurando uma peça de roupa em um cabide"
             />
           </div>
